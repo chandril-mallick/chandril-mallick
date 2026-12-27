@@ -1,53 +1,11 @@
 {
   "username": "chandril-mallick",
-  "updated_at": "2026-12-26T11:32:40.289127+00:00",
-  "total_contributions": 670,
-  "current_streak": 23,
+  "updated_at": "2026-12-27T11:40:48.852416+00:00",
+  "total_contributions": 634,
+  "current_streak": 24,
   "longest_streak": 108,
   "busiest_day": "Wednesday",
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0,
-      "weekday": "Sunday"
-    },
-    {
-      "date": "2025-12-22",
-      "count": 5,
-      "level": 1,
-      "weekday": "Monday"
-    },
-    {
-      "date": "2025-12-23",
-      "count": 12,
-      "level": 2,
-      "weekday": "Tuesday"
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0,
-      "weekday": "Wednesday"
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0,
-      "weekday": "Thursday"
-    },
-    {
-      "date": "2025-12-26",
-      "count": 3,
-      "level": 1,
-      "weekday": "Friday"
-    },
-    {
-      "date": "2025-12-27",
-      "count": 17,
-      "level": 3,
-      "weekday": "Saturday"
-    },
     {
       "date": "2025-12-28",
       "count": 18,
@@ -2228,9 +2186,15 @@
     },
     {
       "date": "2026-12-26",
+      "count": 1,
+      "level": 1,
+      "weekday": "Saturday"
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0,
-      "weekday": "Saturday"
+      "weekday": "Sunday"
     }
   ]
 }
